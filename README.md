@@ -34,4 +34,3 @@ python -m jupyter lab forecast.ipynb
 
 Выводы, презентацию и оформление сделали вместе.
 
-При подготовке признаков использовали [код Daksh Jain](https://github.com/dakshjain19/retail-demand-forecasting) по [лицензии MIT](LICENSE-Daksh-Jain.txt).

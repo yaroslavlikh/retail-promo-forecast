@@ -1,8 +1,6 @@
 # Прогноз покупок с учетом промо
 
-Прогнозируем покупки 500 товаров на следующую неделю. Считаем единицы, купленные участниками панели во всех магазинах.
-
-[Ноутбук](forecast.ipynb) | [Презентация PDF](presentation.pdf) | [Презентация PPTX](presentation.pptx)
+Прогнозируем покупки 500 товаров на следующую неделю. Считаем единицы, купленные участниками панели во всех магазинах
 
 ## Результаты
 
@@ -26,7 +24,7 @@ python download_data.py
 python -m jupyter lab forecast.ipynb
 ```
 
-Скрипт скачает данные [The Complete Journey](https://github.com/bltap-plmarket/dunnhumby-complete-journey/releases/tag/v1.0-data). Если они уже есть, положите `transaction_data.csv`, `product.csv` и `causal_data.csv` в папку `data`.
+Скрипт скачает данные https://github.com/bltap-plmarket/dunnhumby-complete-journey/releases/tag/v1.0-data. Если они уже есть, положите `transaction_data.csv`, `product.csv` и `causal_data.csv` в папку data
 
 Откройте ноутбук в Jupyter и выберите Run All. В нем находятся подготовка данных, эксперименты, SHAP, LIME и выводы.
 

@@ -21,9 +21,7 @@ python -m pip install -r requirements.txt
 python -m jupyter lab forecast.ipynb
 ```
 
-Скачайте [данные The Complete Journey](https://github.com/bltap-plmarket/dunnhumby-complete-journey/releases/tag/v1.0-data) и распакуйте `transaction_data.csv`, `product.csv` и `causal_data.csv` в папку `data` рядом с ноутбуком.
-
-Откройте ноутбук в Jupyter и выберите Run All. В нем находятся подготовка данных, эксперименты, SHAP, LIME и выводы.
+Скачайте https://github.com/bltap-plmarket/dunnhumby-complete-journey/releases/tag/v1.0-data): `transaction_data.csv`, `product.csv` и `causal_data.csv` в папку `data` рядом с ноутбуком.
 
 ## Команда
 

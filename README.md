@@ -18,11 +18,10 @@ cd retail-promo-forecast
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python download_data.py
 python -m jupyter lab forecast.ipynb
 ```
 
-Скрипт скачает данные https://github.com/bltap-plmarket/dunnhumby-complete-journey/releases/tag/v1.0-data. Если они уже есть, положите `transaction_data.csv`, `product.csv` и `causal_data.csv` в папку data
+Скачайте [данные The Complete Journey](https://github.com/bltap-plmarket/dunnhumby-complete-journey/releases/tag/v1.0-data) и распакуйте `transaction_data.csv`, `product.csv` и `causal_data.csv` в папку `data` рядом с ноутбуком.
 
 Откройте ноутбук в Jupyter и выберите Run All. В нем находятся подготовка данных, эксперименты, SHAP, LIME и выводы.
 

@@ -12,8 +12,6 @@
 
 ## Как запустить
 
-Нужен Python 3.13. На macOS для LightGBM установите OpenMP: `brew install libomp`.
-
 ```bash
 git clone https://github.com/yaroslavlikh/retail-promo-forecast.git
 cd retail-promo-forecast
